@@ -1,113 +1,253 @@
 import React from "react";
-import { FaQuoteLeft, FaQuoteRight } from "react-icons/fa6";
-import { mentorDuties } from "../lib/mentorDuties";
-import { skillEnhancements } from "../lib/skillEnhancement";
-import Subscribe from "../components/Subscribe";
+import { motion } from "framer-motion";
+import {
+  FaUsers,
+  FaChalkboardTeacher,
+  FaGlobe,
+  FaComments,
+  FaCogs,
+  FaQuestionCircle
+} from "react-icons/fa";
 
 const Mentorship = () => {
   return (
-    <>
-      <section className="w-full min-h-screen flex flex-col items-center bg-gray-100">
-        <div className="relative w-full h-52 bg-cover bg-no-repeat bg-center bg-[url('/images/mentors.jpg')] md:h-100">
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-          <div className="relative z-20 flex flex-col items-center justify-center h-full px-4 text-center text-white max-w-3xl mx-auto">
-            <h1 className="text-4xl sm:text-3xl font-bold mb-4 md:text-5xl">
-              A Stronger You, With Support
-            </h1>
-
-            <h2 className="text-base sm:text-lg md:text-xl font-medium mb-6 tracking-wider">
-              You don't have to walk alone
-            </h2>
-          </div>
+    <div className="font-poppins bg-[#FFF8E7]">
+      {/* HERO */}
+      <section className="relative w-full h-[70vh] bg-cover bg-center bg-[url('/images/PIC2.jpeg')]">
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="relative z-10 flex flex-col justify-center items-center h-full text-center px-6">
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-4xl md:text-6xl font-bold text-white"
+          >
+            COMMUNITY <br />
+            <sub className="text-xl font-normal">The Catalyst Circle</sub>
+          </motion.h1>
+          <motion.p
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, delay: 0.3 }}
+            className="mt-6 max-w-3xl text-base md:text-xl text-gray-200 leading-relaxed break-words tracking-wide"
+          >
+            A private space for builders, dreamers, and visionaries. <br />
+            Here, leadership meets collaboration, mentorship, and transformation.
+            <br />
+            A 12-month leadership fellowship for disruptive, visionary, and
+            values-driven leaders shaping the future of business, culture, and
+            society.
+          </motion.p>
         </div>
+      </section>
 
-        <div className="w-full px-8 py-10 flex items-center justify-center gap-10">
-          <img
-            src="/images/ment.jpeg"
-            alt="mentorship session"
-            className="hidden md:block w-[43%] h-[18rem]"
-            loading="lazy"
-          />
-          <div className="md:w-[43%] py-10 relative">
-            <FaQuoteLeft className="text-4xl text-[#B89B5E] absolute left-0 top-12 transform -translate-y-1/2" />
-            <p className="text-lg text-black max-w-2xl mx-auto px-4 py-8 relative z-10 [word-spacing:0.2em] tracking-wider">
-              At The Survivors Lounge CIC, we believe healing happens not just
-              through services, but through connection. Our mentorship programme
-              pairs survivors and individuals facing personal adversity with
-              trusted mentors who walk with them — not ahead of them. Whether
-              you're finding your footing after trauma, stepping into
-              independence, or just needing someone who understands, a mentor
-              can make all the difference.
-            </p>
-            <FaQuoteRight className="text-4xl text-[#B89B5E] absolute right-6 bottom-4 transform -translate-y-1/2" />
-          </div>
-        </div>
-
-        <h3 className="font-bold text-2xl text-[#B89B5E]">What Mentors Do</h3>
-
-        <div className="w-full h-fit px-4 mt-6 sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {mentorDuties.map((duty) => (
-            <div
-              key={duty.id}
-              className="w-full h-fit px-4 py-6 rounded-2xl bg-[#B89B5E]  mb-4 border-dashed border-1 border-[#B89B5E]  hover:shadow-lg transition duration-300 md:h-[19rem]"
-            >
-              <img
-                className="w-full h-40 rounded-lg"
-                src={duty.img}
-                alt=""
-              />
-              <h4 className="font-semibold mt-4 text-lg [word-spacing:0.1em] tracking-wide">
-                {duty.title}
-              </h4>
-            </div>
-          ))}
-        </div>
-
-        <button className="bg-[#B89B5E] text-white px-5 py-2 rounded-md hover:bg-blue-700 transition mb-4 mt-5">
-          Get a Mentor
-        </button>
-
-        <p className="my-4 text-center px-2 text-black ">
-          Interested in becoming a mentor to help others find their way?{" "}
-        </p>
-        <a className="no-underline text-[#B89B5E] font-italic hover:underline cursor-pointer mb-2">
-          Become a Volunteer
-        </a>
-        <h3 className="font-bold mt-4 text-2xl text-center text-[#B89B5E] ">
-          Our Skill Enhancement Program
-        </h3>
-        <div className="w-full h-fit px-8 mt-2">
-          <p className="text-gray-100">
-            Our future plans include launching practical skills development
-            sessions to help survivors gain confidence, employment readiness and
-            financial independence.
+      {/* WHO WE ARE */}
+      <section className="py-16 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
+        <motion.div
+          initial={{ opacity: 0, x: -50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="w-full md:w-1/2"
+        >
+          <h2 className="text-3xl md:text-4xl font-bold text-[#1C1E3C] mb-4">
+            You're invited
+          </h2>
+          <p className="text-[#A88200] leading-relaxed text-lg break-words">
+            What if the right strategy, tribe, and mentorship could accelerate
+            your impact? You have a vision. You carry something the world needs.
+            But vision without alignment, clarity, and execution becomes noise.
+            <br />
+            <br />
+            The Catalyst Circle is not just another leadership community. It’s
+            where disruptors are refined, visionaries are activated, and
+            legacy-minded leaders are equipped to lead boldly in the
+            marketplace.
+            <br />
+            <br />
+            Join other high-capacity leaders on a journey of clarity,
+            collaboration, and catalytic transformation.
           </p>
-          <p className="text-gray-600 mt-2">What to expect:</p>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, x: 50 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="w-full md:w-1/2"
+        >
+          <img
+            src="/images/PIC1.jpeg"
+            alt="About Us"
+            className="w-full h-auto rounded-lg shadow-lg"
+          />
+        </motion.div>
+      </section>
 
-          <div className="w-full h-fit md:grid grid-cols-3 mt-6 gap-4 ">
-            {skillEnhancements.map((enhancement) => {
-              const Icon = enhancement.icon;
-              return (
-                <div
-                  key={enhancement.title}
-                  className="w-full h-fit md:h-[7rem] px-4 py-3 rounded-2xl bg-[#B89B5E]/80 border-[#B89B5E]  mb-4 border-3 hover:shadow-lg transition duration-300 flex items-center justify-start gap-4 md:py-6"
-                >
-                  <div className="border-2 border-[#B89B5E] rounded-lg p-3">
-                    <Icon className={`text-3xl ${enhancement.color}`} />
-                  </div>
-                  <h4 className="font-semibold text-lg">{enhancement.title}</h4>
-                </div>
-              );
-            })}
+      {/* FEATURES */}
+      <section className="py-16 bg-[#1C1E3C] text-white">
+  <div className="max-w-6xl mx-auto px-6">
+    <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-[#A88200]">
+      Features
+    </h2>
+    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+      {[
+        { icon: <FaUsers />, text: "Private Online Space (Telegram or Circle)" },
+        { icon: <FaChalkboardTeacher />, text: "Monthly Virtual Huddles" },
+        { icon: <FaComments />, text: "Access to Guest Mentor Q&As" },
+        { icon: <FaCogs />, text: "Peer Pods (interest-based groups)" },
+        { icon: <FaGlobe />, text: "Cross-Industry + Global Connections" },
+        { icon: <FaQuestionCircle />, text: "Community Q & A Support" }, // ✅ new last box
+      ].map((item, i) => (
+        <motion.div
+          key={i}
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: i * 0.2 }}
+          className="flex flex-col items-center justify-center gap-4 bg-white/10 p-6 rounded-lg shadow-md hover:bg-white/20 transition h-full min-h-[200px]"
+        >
+          <div className="text-4xl text-[#A88200]">{item.icon}</div>
+          <p className="text-lg text-center leading-relaxed">{item.text}</p>
+        </motion.div>
+      ))}
+    </div>
+  </div>
+</section>
+
+
+      {/* WHO IT’S FOR */}
+      <section className="py-16 px-6">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl text-[#A88200] font-bold text-center mb-8">
+            Who It’s For
+          </h2>
+          <p className="text-lg text-[#A88200] text-center mb-6">
+            This fellowship is for you if you're:
+          </p>
+          <ul className="list-disc list-inside text-lg space-y-4 text-[#1C1E3C] text-left max-w-xl mx-auto">
+            <li>A young founder, builder, creative, or changemaker</li>
+            <li>
+              Spiritually grounded but navigating the realities of leadership in
+              the marketplace
+            </li>
+            <li>
+              Ready to scale your influence, platform, or business with
+              intentionality
+            </li>
+            <li>
+              Tired of shallow rooms and looking for strategic,
+              purpose-aligned community
+            </li>
+            <li>
+              Hungry to lead without compromising your values, clarity, or voice
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      {/* WHAT YOU’LL GAIN */}
+      <section className="py-16 px-6">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl text-[#A88200] font-bold text-center mb-8">
+            What You'll Gain
+          </h2>
+          <ul className="list-disc list-inside text-lg space-y-4 text-[#1C1E3C] text-left max-w-xl mx-auto">
+            <li>Design and launch your signature platform, business, or initiative</li>
+            <li>Build a personal brand rooted in purpose, not performance</li>
+            <li>Gain strategic clarity around your calling, audience, and market</li>
+            <li>Deepen your capacity to lead with integrity and innovation</li>
+            <li>Become part of a powerful network of catalysts across industries</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* INSIDE THE COMMUNITY */}
+      <section className="py-16 px-6">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl text-[#A88200] font-bold text-center mb-8">
+            Inside the Community
+          </h2>
+          <ul className="list-disc list-inside text-lg space-y-4 text-[#1C1E3C] text-left max-w-xl mx-auto">
+            <li>A guided curriculum</li>
+            <li>Monthly masterclasses & strategy sessions</li>
+            <li>Peer Catalyst Circles for collaboration + accountability</li>
+            <li>Disruptor Dialogues with industry leaders</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* YEAR 1 JOURNEY */}
+      <section className="bg-[#1C1E3C] py-16 px-6">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl text-[#A88200] font-bold text-center mb-12">
+            The YEAR 1 Journey
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              { title: "PHASE 1: FOUNDATION", text: "Clarity & Identity" },
+              { title: "PHASE 2: ACTIVATION", text: "Execution & Systems" },
+              { title: "PHASE 3: INFLUENCE", text: "Positioning & Visibility" },
+              { title: "PHASE 4: LEGACY", text: "Leadership & Multiplication" },
+            ].map((phase, i) => (
+              <div
+                key={i}
+                className="bg-blue-50 p-6 rounded-lg text-center shadow-md"
+              >
+                <h3 className="text-lg font-semibold mb-2 text-[#1C1E3C]">
+                  {phase.title}
+                </h3>
+                <p className="text-[#A88200]">{phase.text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
-      <section className="bg-gray-100">
-        
-          <Subscribe />
-        
+
+      {/* COMMITMENT */}
+      <section className="py-16 px-6">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-3xl text-[#A88200] font-bold mb-6">
+            The Commitment
+          </h2>
+          <p className="text-lg text-[#1C1E3C]">
+            Time Investment: 6–8 hours/month
+          </p>
+        </div>
       </section>
-    </>
+
+      {/* CTA */}
+      <section className="bg-[#1C1E3C] text-white py-16 px-6 text-center">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl font-bold mb-6">Ready to Rise?</h2>
+          <p className="text-lg mb-4">
+            High-impact strategy. Legacy-level transformation.
+          </p>
+          <p className="text-lg mb-8 leading-relaxed">
+            If you’re ready to move from potential to power, from clarity to
+            execution — this is your circle.
+          </p>
+          <a
+            id="apply"
+            href="#"
+            className="bg-white text-[#1C1E3C] px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition"
+          >
+            Apply Now
+          </a>
+        </div>
+      </section>
+
+      {/* QUOTE */}
+      <section className="bg-[#1B1F3B] py-20">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8 }}
+          className="max-w-4xl mx-auto text-center px-6"
+        >
+          <h2 className="text-2xl md:text-3xl text-white italic leading-relaxed">
+            “Leadership is lonely until you find your people.”
+          </h2>
+        </motion.div>
+      </section>
+    </div>
   );
 };
 

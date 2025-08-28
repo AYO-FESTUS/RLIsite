@@ -10,91 +10,36 @@ import { FaLocationPin } from "react-icons/fa6";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#B89B5E] text-white py-6 w-full h-fit flex flex-col items-center">
-     
-        <div className="w-full flex h-fit md:w-fit">
-          {/* <img
-            src="/logos/logo-no-bg.png"
-            alt=""
-            className="h-30 w-28 hidden md:w-40 md:mr-12 md:ml-4 md:mt-2  md:h-30 -ml-4 bg-black rounded-[1rem] shadow-xl"
-          /> */}
-          <address className="not-italic ml-13 mb-2 text-sm flex flex-col md:-ml-4">
-            <p className="text-lg font-bold mb-1 tracking-wide md:text-2xl md:mb-2 md:font-semibold">
-              The Survivors Lounge CIC
-            </p>
-            <p className="[word-spacing:0.1em] mb-1 tracking-wide md:text-[1.1rem] md:mb-2 flex items-center gap-1">
-              <FaLocationPin className="text-[1rem]" />
-              Greater London, United Kingdom.
-            </p>
-            <p className="[word-spacing:0.1em] mb-1 tracking-wide md:text-[1.1rem] md:mb-2 flex items-center gap-1">
-              <IoMdMail className="text-[1rem]" />
-              support@thesurvivorslounge.com
-            </p>
-            <p className="[word-spacing:0.1em] mb-1 tracking-wide md:text-[1.1rem] md:mb-2 flex items-center gap-1">
-              <FaPhone className="text-[1rem]" />
-              +44
-            </p>
-            <p className="[word-spacing:0.1em] tracking-wide md:text-[1.1rem] md:mb-2 flex items-center gap-1">
-              <FaBuilding className="text-[1rem]" />
-              <strong>RCN</strong>: 267256
-            </p>
-          </address>
-        </div>
+    <footer className="bg-[#1C1E3C] text-white py-10 px-6">
+      {/* Footer Bottom */}
+      <div className="border-t border-gray-400 mt-10 pt-6 text-center">
+        <p className="text-xs text-gray-300">
+          Copyright © Rise Leadership Institute. <br /> <br />
+          All Right Reserved.
+        </p>
 
-        <div className="flex gap-4 md:mt-4 md:gap-6">
-          <a
-            href="https://www.linkedin.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="hover:text-[#B89B5E]/70 transition "
-          >
-            <FaLinkedin className="md:text-3xl" />
+        {/* Links */}
+        <div className="mt-2 space-x-4">
+          <a href="#" className="text-sm hover:underline">
+            Privacy & Policy
           </a>
-          <a
-            href="https://www.instagram.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
-            className="hover:text-pink-300 transition"
-          >
-            <FaInstagram className="md:text-3xl" />
-          </a>
-          <a
-            href="https://www.facebook.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-            className="hover:text-blue-300 transition"
-          >
-            <FaFacebook className="md:text-3xl" />
+          <a href="#" className="text-sm hover:underline">
+            Terms & Conditions of Use
           </a>
         </div>
 
-      
-      <br /><br />
-      
-      <div className="w-full h-fit md:flex md:justify-center md:items-center md:gap-6">
-      <div className="flex justify-center gap-4 text-sm md:text-[1.1rem] md:self-start md:pl-16 md:flex md:gap-6">
-        <a
-          href="/privacy-policy"
-          className=" hover:underline"
-        >
-          Privacy Policy
-        </a>
-        <span className="hidden sm:inline">|</span>
-        <a
-          href="/safeguarding-policy"
-          className="hover:underline"
-        >
-          Safeguarding Policy
-        </a>
-      </div>
-
-      
-      <p className="font-semibold text-center md:text-xl">
-        &copy; {new Date().getFullYear()} The Survivors Lounge CIC
-      </p>
+        {/* Social Icons */}
+        <div className="flex justify-center mt-4 space-x-5 text-xl">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+            <FaFacebook className="hover:text-blue-500 transition-colors" />
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+            <FaLinkedin className="hover:text-blue-400 transition-colors" />
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+            <FaInstagram className="hover:text-pink-500 transition-colors" />
+          </a>
+        </div>
       </div>
     </footer>
   );

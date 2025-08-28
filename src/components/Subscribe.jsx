@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { motion } from "framer-motion";
 
 const Subscribe = () => {
   const [email, setEmail] = useState("");
@@ -11,12 +12,15 @@ const Subscribe = () => {
   };
 
   return (
-    <div className="w-full max-w-xl mx-auto px-6 py-15 rounded shadow-xl bg-gray-100 text-center">
+     <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.9 }} className="w-full max-w-xl mx-auto px-6 py-15 rounded shadow-xl bg-[#1C1E3C] text-center">
       <div className="mb-6">
-        <h2 className="text-3xl sm:text-4xl font-bold text-[#B89B5E] mb-2">
+        <h2 className="text-3xl sm:text-4xl font-bold text-[#A88200] mb-2">
           Subscribe to Our Newsletter
         </h2>
-        <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
+        <p className="text-white text-base sm:text-lg leading-relaxed">
           Stay informed on our updates, events , and support resources.
         </p>
       </div>
@@ -36,7 +40,7 @@ const Subscribe = () => {
         <button
           type="submit"
          
-            className="bg-[#B89B5E] text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md hover:bg-[#A4844E] transition cursor-pointer"
+            className="bg-[#A88200] text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md hover:bg-[#A4844E] transition cursor-pointer"
           >
              Subscribe
           
@@ -48,7 +52,7 @@ const Subscribe = () => {
           Thank you for subscribing!
         </p>
       )}
-    </div>
+    </motion.div>
   );
 };
 

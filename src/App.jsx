@@ -53,6 +53,11 @@ import Blog from "./pages/Blog";
 import Donation from "./pages/Donation";
 import Mentorship from "./pages/Mentorship";
 import BlogPost from "./pages/BlogPost";
+import Landing from "./pages/Landing";
+
+import Conversation from "./pages/Conversation";
+import Conferences from "./pages/Conferences";
+import Login from "./pages/Login";
 
 
 const router = createBrowserRouter([
@@ -62,13 +67,22 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       { path: "about", element: <About /> },
-      { path: "blog", element: <Blog /> },
+      { path: "courses", element: <Blog /> },
       { path: "donation", element: <Donation /> },
+      
        { path: "blog/:slug", element: <BlogPost /> },
-      { path: "mentorship", element: <Mentorship  /> },
+      { path: "community", element: <Mentorship  /> },
+      {path: "conversation", element: <Conversation />},
+      {path: "conferences", element: <Conferences />},
+      {path: "login", element: <Login />},
+
 
       { path: "*", element: <h1>404 - Page Not Found</h1> },
     ],
+  },
+  {
+    path: "/landing",
+    element: <Landing />, // ✅ separate route without Layout
   },
 ]);
 
